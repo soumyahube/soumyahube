@@ -17,8 +17,8 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-soumya--laaouina-B1D58A?style=for-the-badge&logo=linkedin&logoColor=0D1117&labelColor=0D1117)](https://linkedin.com/in/soumya-laaouina)
-[![Email](https://img.shields.io/badge/Email-soumya.laaouina1%40gmail.com-B1D58A?style=for-the-badge&logo=gmail&logoColor=0D1117&labelColor=0D1117)](mailto:soumya.laaouina1@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-soumya--laaouina-B1D58A?style=for-the-badge&logo=linkedin&logoColor=B1D58A&labelColor=0D1117)](https://linkedin.com/in/soumya-laaouina)
+[![Email](https://img.shields.io/badge/Email-soumya.laaouina1%40gmail.com-B1D58A?style=for-the-badge&logo=gmail&logoColor=B1D58A&labelColor=0D1117)](mailto:soumya.laaouina1@gmail.com)
 
 </div>
 
@@ -47,7 +47,7 @@ Je conçois des **pipelines de données**, des architectures **temps réel** et 
 
 `Kafka` `Flink` `Spark` `Cassandra` `MinIO` `FastAPI` `Grafana`
 
-[![Voir le code](https://img.shields.io/badge/Voir%20le%20code-B1D58A?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=0D1117)](https://github.com/soumyahube/taasim_big_data)
+[![Voir le code](https://img.shields.io/badge/Voir%20le%20code-B1D58A?style=for-the-badge&logo=github&logoColor=B1D58A&labelColor=0D1117)](https://github.com/soumyahube/NOM-DU-REPO-TAASIM)
 
 ---
 
@@ -60,7 +60,7 @@ Je conçois des **pipelines de données**, des architectures **temps réel** et 
 
 `Airflow` `scikit-learn` `MLflow` `DVC` `SHAP` `Docker`
 
-[![Voir le code](https://img.shields.io/badge/Voir%20le%20code-B1D58A?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=0D1117)](https://github.com/soumyahube/mlops-diamonds)
+[![Voir le code](https://img.shields.io/badge/Voir%20le%20code-B1D58A?style=for-the-badge&logo=github&logoColor=B1D58A&labelColor=0D1117)](https://github.com/soumyahube/NOM-DU-REPO-MLOPS)
 
 ---
 
@@ -69,7 +69,7 @@ Je conçois des **pipelines de données**, des architectures **temps réel** et 
 
 `Python` `API REST` `Adzuna`
 
-[![Voir le code](https://img.shields.io/badge/Voir%20le%20code-B1D58A?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=0D1117)](https://github.com/soumyahube/job_intelligent)
+[![Voir le code](https://img.shields.io/badge/Voir%20le%20code-B1D58A?style=for-the-badge&logo=github&logoColor=B1D58A&labelColor=0D1117)](https://github.com/soumyahube/job_intelligent)
 
 ---
 
@@ -77,23 +77,23 @@ Je conçois des **pipelines de données**, des architectures **temps réel** et 
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-B1D58A?style=flat-square&logo=python&logoColor=0D1117&labelColor=0D1117)
-![SQL](https://img.shields.io/badge/SQL-B1D58A?style=flat-square&logo=postgresql&logoColor=0D1117&labelColor=0D1117)
-![Java](https://img.shields.io/badge/Java-B1D58A?style=flat-square&logo=openjdk&logoColor=0D1117&labelColor=0D1117)
-![Kafka](https://img.shields.io/badge/Kafka-B1D58A?style=flat-square&logo=apachekafka&logoColor=0D1117&labelColor=0D1117)
-![Spark](https://img.shields.io/badge/Spark-B1D58A?style=flat-square&logo=apachespark&logoColor=0D1117&labelColor=0D1117)
-![Flink](https://img.shields.io/badge/Flink-B1D58A?style=flat-square&logo=apacheflink&logoColor=0D1117&labelColor=0D1117)
-![Airflow](https://img.shields.io/badge/Airflow-B1D58A?style=flat-square&logo=apacheairflow&logoColor=0D1117&labelColor=0D1117)
-![Databricks](https://img.shields.io/badge/Databricks-B1D58A?style=flat-square&logo=databricks&logoColor=0D1117&labelColor=0D1117)
-![MLflow](https://img.shields.io/badge/MLflow-B1D58A?style=flat-square&logo=mlflow&logoColor=0D1117&labelColor=0D1117)
-![Docker](https://img.shields.io/badge/Docker-B1D58A?style=flat-square&logo=docker&logoColor=0D1117&labelColor=0D1117)
-![FastAPI](https://img.shields.io/badge/FastAPI-B1D58A?style=flat-square&logo=fastapi&logoColor=0D1117&labelColor=0D1117)
-![Git](https://img.shields.io/badge/Git-B1D58A?style=flat-square&logo=git&logoColor=0D1117&labelColor=0D1117)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-B1D58A?style=flat-square&logo=postgresql&logoColor=0D1117&labelColor=0D1117)
-![MongoDB](https://img.shields.io/badge/MongoDB-B1D58A?style=flat-square&logo=mongodb&logoColor=0D1117&labelColor=0D1117)
-![Grafana](https://img.shields.io/badge/Grafana-B1D58A?style=flat-square&logo=grafana&logoColor=0D1117&labelColor=0D1117)
-![Power BI](https://img.shields.io/badge/Power%20BI-B1D58A?style=flat-square&logo=powerbi&logoColor=0D1117&labelColor=0D1117)
-![Streamlit](https://img.shields.io/badge/Streamlit-B1D58A?style=flat-square&logo=streamlit&logoColor=0D1117&labelColor=0D1117)
+![Python](https://img.shields.io/badge/Python-B1D58A?style=flat-square&logo=python&logoColor=B1D58A&labelColor=0D1117)
+![SQL](https://img.shields.io/badge/SQL-B1D58A?style=flat-square&logo=mysql&logoColor=B1D58A&labelColor=0D1117)
+![Java](https://img.shields.io/badge/Java-B1D58A?style=flat-square&logo=openjdk&logoColor=B1D58A&labelColor=0D1117)
+![Kafka](https://img.shields.io/badge/Kafka-B1D58A?style=flat-square&logo=apachekafka&logoColor=B1D58A&labelColor=0D1117)
+![Spark](https://img.shields.io/badge/Spark-B1D58A?style=flat-square&logo=apachespark&logoColor=B1D58A&labelColor=0D1117)
+![Flink](https://img.shields.io/badge/Flink-B1D58A?style=flat-square&logo=apacheflink&logoColor=B1D58A&labelColor=0D1117)
+![Airflow](https://img.shields.io/badge/Airflow-B1D58A?style=flat-square&logo=apacheairflow&logoColor=B1D58A&labelColor=0D1117)
+![Databricks](https://img.shields.io/badge/Databricks-B1D58A?style=flat-square&logo=databricks&logoColor=B1D58A&labelColor=0D1117)
+![MLflow](https://img.shields.io/badge/MLflow-B1D58A?style=flat-square&logo=mlflow&logoColor=B1D58A&labelColor=0D1117)
+![Docker](https://img.shields.io/badge/Docker-B1D58A?style=flat-square&logo=docker&logoColor=B1D58A&labelColor=0D1117)
+![FastAPI](https://img.shields.io/badge/FastAPI-B1D58A?style=flat-square&logo=fastapi&logoColor=B1D58A&labelColor=0D1117)
+![Git](https://img.shields.io/badge/Git-B1D58A?style=flat-square&logo=git&logoColor=B1D58A&labelColor=0D1117)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-B1D58A?style=flat-square&logo=postgresql&logoColor=B1D58A&labelColor=0D1117)
+![MongoDB](https://img.shields.io/badge/MongoDB-B1D58A?style=flat-square&logo=mongodb&logoColor=B1D58A&labelColor=0D1117)
+![Grafana](https://img.shields.io/badge/Grafana-B1D58A?style=flat-square&logo=grafana&logoColor=B1D58A&labelColor=0D1117)
+![Power BI](https://img.shields.io/badge/Power%20BI-B1D58A?style=flat-square&logo=powerbi&logoColor=B1D58A&labelColor=0D1117)
+![Streamlit](https://img.shields.io/badge/Streamlit-B1D58A?style=flat-square&logo=streamlit&logoColor=B1D58A&labelColor=0D1117)
 
 </div>
 
